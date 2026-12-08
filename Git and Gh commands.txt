@@ -1,0 +1,125 @@
+Git commands – Your learning notes
+
+
+1. Clone and open projects
+
+Command  													What it does
+
+gh auth status 												Checks GitHub authentication
+
+gh repo clone username/repository							Downloads a GitHub repository
+
+git clone URL												Clones a repository using Git
+
+cd repository												Enters the project folder
+
+code .														Opens the current folder in VS Code
+
+
+
+2. Check file changes
+
+Command                                                                                                    What it does
+
+git status                                                                                                       Shows file status
+
+git diff                  	 										        Shows unstaged changes
+
+git diff filename											        Shows unstaged changes in one file
+
+git diff --staged											        Shows staged changes
+
+git diff HEAD~1 HEAD  									        Compares the previous commit with the latest commit
+
+git diff HEAD~2 HEAD									        Compares two commits back with the latest commit
+
+
+
+3. Add and commit files
+
+Command												        What it does
+  
+git add filename 											Stages one file
+
+git add .														Stages all changes in the current directory
+
+git commit -m "message"									Saves staged changes as a commit
+
+
+
+4. View commit history
+
+Command													What it does
+
+git log														Shows detailed commit history
+
+git log --oneline												Shows short commit history
+
+git show													Shows the latest commit
+
+git show HEAD												Shows the latest commit
+
+git show HEAD~1											Shows the previous commit
+
+git show HEAD~2											Shows two commits back
+
+git show COMMIT_ID										Shows a particular commit
+
+git show HEAD~1:project.py									Displays the older version of a file
+
+git --no-pager show											Displays commit information without the pager
+
+Remember:
+
+HEAD = Latest commit.
+
+HEAD~1 = One commit backwards.
+
+HEAD~2 = Two commits backwards.
+
+
+
+5. Restore and unstage files
+
+Command													What it does
+
+git restore filename											Discards unstaged changes
+
+git restore --staged filename									Unstages a file but keeps changes
+
+git restore --staged .											Unstages all staged files
+
+git restore --source=HEAD~1 filename						Restores a file from the previous commit
+
+Example:
+
+bash
+git restore --source=HEAD~1 README.md
+This restores the previous committed version of README.md.
+
+
+
+6. Reset commits
+
+Command													What it does
+
+git reset --soft HEAD~1										Removes the latest commit but keeps changes staged
+
+git reset HEAD~1											Removes the latest commit but keeps changes unstaged
+
+git reset --hard HEAD~1										Removes the latest commit and discards associated changes
+
+Be
+careful
+ git reset --hard can permanently discard work.
+
+
+
+7. Push changes to GitHub
+
+Command													What it does
+
+git push														Uploads local commits to GitHub
+
+
+

@@ -122,4 +122,15 @@ Command													What it does
 git push														Uploads local commits to GitHub
 
 
+8. Git branches
+
+Command 													What id does
+
+git branch 													Shows local branches
+
+git branch -r 												Shows remote branches
+
+git branch -a 												Shows all branches
+
+
 

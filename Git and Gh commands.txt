@@ -1,4 +1,4 @@
-Git commands – Your learning notes
+Git commands – Your learning notes everyday
 
 
 1. Clone and open projects
